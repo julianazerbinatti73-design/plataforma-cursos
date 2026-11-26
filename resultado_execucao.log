@@ -1,37 +1,7 @@
 ==========================================
  TESTES AUTOMATIZADOS - PLATAFORMA CURSOS
- Data: qui 12 nov 2026 11:39:49 -03
+ Data: qui 19 nov 2026 11:37:00 -03
 ==========================================
 ========== TESTES DE CURSOS ==========
-[APROVADO] Cadastrar curso - HTTP 201
-[APROVADO] Listar cursos - HTTP 200
-[APROVADO] Buscar curso por ID - HTTP 200
-[APROVADO] Filtrar cursos por categoria - HTTP 200
-[APROVADO] Pesquisar cursos por nome - HTTP 200
-[APROVADO] Validar cadastro de curso - HTTP 400
-[APROVADO] Atualizar curso - HTTP 200
-[APROVADO] Atualizar parcialmente curso - HTTP 200
-[APROVADO] Validar atualizacao de curso - HTTP 400
-========== TESTES DE MATRICULAS ==========
-[APROVADO] Cadastrar matricula - HTTP 201
-[APROVADO] Listar matriculas - HTTP 200
-[APROVADO] Buscar matricula por ID - HTTP 200
-[APROVADO] Filtrar por aluno - HTTP 200
-[APROVADO] Filtrar por curso - HTTP 200
-[APROVADO] Filtrar por status - HTTP 200
-[APROVADO] Validar cadastro de matricula - HTTP 400
-[APROVADO] Atualizar matricula - HTTP 200
-[APROVADO] Atualizar parcialmente matricula - HTTP 200
-[APROVADO] Validar atualizacao de matricula - HTTP 400
-[APROVADO] Excluir matricula - HTTP 200
-[APROVADO] Verificar matricula excluida - HTTP 404
-========== TESTES FINAIS ==========
-[APROVADO] Excluir curso - HTTP 200
-[APROVADO] Verificar curso excluido - HTTP 404
-[APROVADO] Verificar rota inexistente - HTTP 404
-==========================================
-TOTAL: 24
-APROVADOS: 24
-REPROVADOS: 0
-==========================================
-RESULTADO: TODOS OS TESTES APROVADOS
+[REPROVADO] Cadastrar curso - Esperado: 201 | Recebido: 000
+ERRO: Nao foi possivel cadastrar o curso.
