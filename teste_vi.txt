@@ -1,0 +1,3 @@
+// [FLUXO] Recebendo dados da API
+// [TRANSF] Tratando os dados recebidos
+// [ERRO] Validando falhas da aplicacao
