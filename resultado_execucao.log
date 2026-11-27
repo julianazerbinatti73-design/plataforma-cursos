@@ -1,10 +1,42 @@
-// [FLUXO] Iniciando os testes automatizados
 ==========================================
  TESTES AUTOMATIZADOS - PLATAFORMA CURSOS
- Data: qui 19 nov 2026 11:37:00 -03
+ Data: sex 27 nov 2026 12:53:26 -03
 ==========================================
+[FLUXO] Iniciando testes automatizados...
+[FLUXO] Iniciando testes de cursos...
 ========== TESTES DE CURSOS ==========
-
-// [ERRO] Falha ao cadastrar curso
-[REPROVADO] Cadastrar curso - Esperado: 201 | Recebido: 000
-ERRO: Nao foi possivel cadastrar o curso.
+[SUCESSO] [APROVADO] Cadastrar curso - HTTP 201
+[SUCESSO] [APROVADO] Listar cursos - HTTP 200
+[SUCESSO] [APROVADO] Buscar curso por ID - HTTP 200
+[SUCESSO] [APROVADO] Filtrar cursos por categoria - HTTP 200
+[SUCESSO] [APROVADO] Pesquisar cursos por nome - HTTP 200
+[SUCESSO] [APROVADO] Validar cadastro de curso - HTTP 400
+[SUCESSO] [APROVADO] Atualizar curso - HTTP 200
+[SUCESSO] [APROVADO] Atualizar parcialmente curso - HTTP 200
+[SUCESSO] [APROVADO] Validar atualizacao de curso - HTTP 400
+[FLUXO] Iniciando testes de matriculas...
+========== TESTES DE MATRICULAS ==========
+[SUCESSO] [APROVADO] Cadastrar matricula - HTTP 201
+[SUCESSO] [APROVADO] Listar matriculas - HTTP 200
+[SUCESSO] [APROVADO] Buscar matricula por ID - HTTP 200
+[SUCESSO] [APROVADO] Filtrar por aluno - HTTP 200
+[SUCESSO] [APROVADO] Filtrar por curso - HTTP 200
+[SUCESSO] [APROVADO] Filtrar por status - HTTP 200
+[SUCESSO] [APROVADO] Validar cadastro de matricula - HTTP 400
+[SUCESSO] [APROVADO] Atualizar matricula - HTTP 200
+[SUCESSO] [APROVADO] Atualizar parcialmente matricula - HTTP 200
+[SUCESSO] [APROVADO] Validar atualizacao de matricula - HTTP 400
+[SUCESSO] [APROVADO] Excluir matricula - HTTP 200
+[SUCESSO] [APROVADO] Verificar matricula excluida - HTTP 404
+[FLUXO] Iniciando testes finais...
+========== TESTES FINAIS ==========
+[SUCESSO] [APROVADO] Excluir curso - HTTP 200
+[SUCESSO] [APROVADO] Verificar curso excluido - HTTP 404
+[SUCESSO] [APROVADO] Verificar rota inexistente - HTTP 404
+[TRANSF] Consolidando resultados...
+==========================================
+TOTAL: 24
+APROVADOS: 24
+REPROVADOS: 0
+==========================================
+[SUCESSO] RESULTADO: TODOS OS TESTES APROVADOS
