@@ -1,4 +1,4 @@
-
+// [FLUXO] Recebendo dados da API
 const express = require("express");
 
 const cursosRoutes = require("./routes/cursosRoutes");
@@ -20,13 +20,14 @@ app.get("/", (req, res) => {
 app.use("/api/cursos", cursosRoutes);
 app.use("/api/matriculas", matriculasRoutes);
 
+// [TRANSF] Tratando os dados recebidos
 app.use((req, res) => {
     res.status(404).json({
         erro: "Endpoint nao encontrado."
     });
 });
 
+// [ERRO] Validando falhas da aplicação
 app.listen(PORT, "0.0.0.0", () => {
     console.log(`Servidor rodando na porta ${PORT}`);
 });
-

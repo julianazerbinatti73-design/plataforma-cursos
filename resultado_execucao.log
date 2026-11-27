@@ -1,7 +1,10 @@
+// [FLUXO] Iniciando os testes automatizados
 ==========================================
  TESTES AUTOMATIZADOS - PLATAFORMA CURSOS
  Data: qui 19 nov 2026 11:37:00 -03
 ==========================================
 ========== TESTES DE CURSOS ==========
+
+// [ERRO] Falha ao cadastrar curso
 [REPROVADO] Cadastrar curso - Esperado: 201 | Recebido: 000
 ERRO: Nao foi possivel cadastrar o curso.

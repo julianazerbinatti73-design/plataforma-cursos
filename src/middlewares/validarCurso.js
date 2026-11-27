@@ -1,6 +1,8 @@
+// [FLUXO] Recebendo dados da API
 function validarCurso(req, res, next) {
     const { nome, descricao, carga_horaria, categoria, instrutor } = req.body;
 
+    // [ERRO] Validando falhas da aplicação
     if (!nome || !descricao || !categoria || !instrutor) {
         return res.status(400).json({
             mensagem: "Todos os campos do curso são obrigatórios."
@@ -22,6 +24,7 @@ function validarCurso(req, res, next) {
         });
     }
 
+    // [TRANSF] Tratando os dados recebidos
     next();
 }
 

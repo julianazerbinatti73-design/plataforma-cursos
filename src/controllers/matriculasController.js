@@ -1,4 +1,4 @@
-
+// [FLUXO] Recebendo e acessando os dados da API
 const matriculas = require("../data/matriculas");
 
 let proximoId = 1;
@@ -31,9 +31,9 @@ function listarMatriculas(req, res) {
 
 function buscarMatricula(req, res) {
     const id = Number(req.params.id);
-
     const matricula = matriculas.find(item => item.id === id);
 
+    // [ERRO] Verificando se a matrícula existe
     if (!matricula) {
         return res.status(404).json({
             erro: "Matricula nao encontrada."
@@ -43,6 +43,7 @@ function buscarMatricula(req, res) {
     return res.status(200).json(matricula);
 }
 
+// [TRANSF] Cadastrando e manipulando os dados
 function cadastrarMatricula(req, res) {
     const { aluno, email, curso_id } = req.body;
 
@@ -65,9 +66,9 @@ function cadastrarMatricula(req, res) {
 
 function atualizarMatricula(req, res) {
     const id = Number(req.params.id);
-
     const matricula = matriculas.find(item => item.id === id);
 
+    // [ERRO] Validando a existência e os dados da matrícula
     if (!matricula) {
         return res.status(404).json({
             erro: "Matricula nao encontrada."
@@ -98,7 +99,6 @@ function atualizarMatricula(req, res) {
 
 function excluirMatricula(req, res) {
     const id = Number(req.params.id);
-
     const indice = matriculas.findIndex(item => item.id === id);
 
     if (indice === -1) {
@@ -114,6 +114,7 @@ function excluirMatricula(req, res) {
     });
 }
 
+// [TRANSF] Exportando as funções
 module.exports = {
     listarMatriculas,
     buscarMatricula,
@@ -121,4 +122,3 @@ module.exports = {
     atualizarMatricula,
     excluirMatricula
 };
-
