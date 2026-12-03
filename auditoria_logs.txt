@@ -1,0 +1,17 @@
+======================================
+AUDITORIA - PLATAFORMA DE CURSOS
+======================================
+Linhas analisadas: 42
+Erros HTTP 400: 4
+Erros HTTP 404: 3
+Mensagens de erro: 1
+
+DETALHAMENTO DOS ERROS:
+13:[SUCESSO] [APROVADO] Validar cadastro de curso - HTTP 400
+16:[SUCESSO] [APROVADO] Validar atualizacao de curso - HTTP 400
+25:[SUCESSO] [APROVADO] Validar cadastro de matricula - HTTP 400
+28:[SUCESSO] [APROVADO] Validar atualizacao de matricula - HTTP 400
+30:[SUCESSO] [APROVADO] Verificar matricula excluida - HTTP 404
+34:[SUCESSO] [APROVADO] Verificar curso excluido - HTTP 404
+35:[SUCESSO] [APROVADO] Verificar rota inexistente - HTTP 404
+40:REPROVADOS: 0

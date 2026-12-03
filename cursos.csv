@@ -1,0 +1,4 @@
+"ID","NOME","DESCRICAO","CARGA_HORARIA","CATEGORIA","INSTRUTOR","ATIVO"
+2,"Desenvolvimento Web","Curso de desenvolvimento de aplicações web.",80,"Tecnologia","Carlos Silva",true
+3,"Banco de Dados","Curso de modelagem e gerenciamento de bancos de dados.",60,"Tecnologia","Ana Souza",true
+4,"Gestão Empresarial","Curso de administração e gestão de empresas.",40,"Gestão","Marcos Oliveira",true
