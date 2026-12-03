@@ -190,8 +190,8 @@ fuser -k 3018/tcp
 
 ----------------------------------------------
 Para visualização de gráficos:
-
 Cadastrar cursos
+
 Curso 1 — Desenvolvimento Web
 curl -i -X POST http://localhost:3018/api/cursos -H "Content-Type: application/json" -d '{"nome":"Desenvolvimento Web","descricao":"Desenvolvimento de sites e aplicações web","carga_horaria":80,"categoria":"Programacao","instrutor":"Carlos Silva"}'
 
@@ -203,6 +203,7 @@ curl -i -X POST http://localhost:3018/api/cursos -H "Content-Type: application/j
 
 
 Cadastrar matrículas
+
 Matrícula 1
 curl -i -X POST http://localhost:3018/api/matriculas -H "Content-Type: application/json" -d '{"aluno":"Joao Pereira","email":"joao@email.com","curso_id":1}'
 
