@@ -189,6 +189,112 @@ Exercício 3:
 fuser -k 3018/tcp
 
 ----------------------------------------------
+Para visualização de gráficos:
+Curso 1 — Desenvolvimento Web
+curl -i -X POST http://localhost:3018/api/cursos \
+-H "Content-Type: application/json" \
+-d '{
+  "nome": "Desenvolvimento Web",
+  "descricao": "Desenvolvimento de sites e aplicações web",
+  "carga_horaria": 80,
+  "categoria": "Programacao",
+  "instrutor": "Carlos Silva"
+}'
+
+
+Curso 2 — Banco de Dados
+curl -i -X POST http://localhost:3018/api/cursos \
+-H "Content-Type: application/json" \
+-d '{
+  "nome": "Banco de Dados",
+  "descricao": "Modelagem e gerenciamento de bancos de dados",
+  "carga_horaria": 60,
+  "categoria": "Tecnologia",
+  "instrutor": "Mariana Costa"
+}'
+
+
+Curso 3 — Design Digital
+curl -i -X POST http://localhost:3018/api/cursos \
+-H "Content-Type: application/json" \
+-d '{
+  "nome": "Design Digital",
+  "descricao": "Fundamentos de design e comunicação visual",
+  "carga_horaria": 40,
+  "categoria": "Design",
+  "instrutor": "Ana Souza"
+}'
+
+
+Resultado esperado
+Cada cadastro deve retornar HTTP/1.1 201 Created.
+
+Os IDs serão gerados automaticamente. Como os arrays começam vazios, os três primeiros cursos normalmente receberão IDs 1, 2 e 3.
+
+Os nomes e dados acima são registros de demonstração para testar o projeto. Se forem dados reais, substitua pelos cursos cadastrados no seu trabalho.
+3. Conferir os cursos cadastrados
+Execute:
+curl -s http://localhost:3018/api/cursos | jq .
+
+
+Você deverá visualizar os três cursos em formato JSON, incluindo seus IDs, categorias, cargas horárias e instrutores.
+4. Cadastrar as matrículas
+Agora vamos vincular alunos aos cursos.
+
+A matrícula precisa receber um curso_id que exista na API.
+
+##Matrícula 1 — Desenvolvimento Web##
+curl -i -X POST http://localhost:3018/api/matriculas \
+-H "Content-Type: application/json" \
+-d '{
+  "aluno": "Joao Pereira",
+  "email": "joao@email.com",
+  "curso_id": 1
+}'
+
+
+##Matrícula 2 — Desenvolvimento Web##
+curl -i -X POST http://localhost:3018/api/matriculas \
+-H "Content-Type: application/json" \
+-d '{
+  "aluno": "Maria Oliveira",
+  "email": "maria@email.com",
+  "curso_id": 1
+}'
+
+
+##Matrícula 3 — Banco de Dados##
+curl -i -X POST http://localhost:3018/api/matriculas \
+-H "Content-Type: application/json" \
+-d '{
+  "aluno": "Pedro Santos",
+  "email": "pedro@email.com",
+  "curso_id": 2
+}'
+
+
+##Matrícula 4 — Design Digital##
+curl -i -X POST http://localhost:3018/api/matriculas \
+-H "Content-Type: application/json" \
+-d '{
+  "aluno": "Julia Martins",
+  "email": "julia@email.com",
+  "curso_id": 3
+}'
+
+
+Cada matrícula deve retornar 201 Created e receber automaticamente o status ativa.
+##5. Conferir as matrículas##
+Execute:
+curl -s http://localhost:3018/api/matriculas | jq .
+
+
+Você deverá encontrar quatro matrículas, cada uma relacionada ao curso correspondente.
+
+Todos estarão inicialmente com status ativa.
+##6. Consultar o dashboard##
+Agora vamos conferir se a API está calculando os dados corretamente:
+curl -s http://localhost:3018/api/v1/dashboard | jq .
 
 ## Observação
 
