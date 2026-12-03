@@ -193,6 +193,7 @@ Para visualização de gráficos:
 Cadastrar cursos
 
 Curso 1 — Desenvolvimento Web
+
 curl -i -X POST http://localhost:3018/api/cursos -H "Content-Type: application/json" -d '{"nome":"Desenvolvimento Web","descricao":"Desenvolvimento de sites e aplicações web","carga_horaria":80,"categoria":"Programacao","instrutor":"Carlos Silva"}'
 
 Curso 2 — Banco de Dados
@@ -205,19 +206,24 @@ curl -i -X POST http://localhost:3018/api/cursos -H "Content-Type: application/j
 Cadastrar matrículas
 
 Matrícula 1
+
 curl -i -X POST http://localhost:3018/api/matriculas -H "Content-Type: application/json" -d '{"aluno":"Joao Pereira","email":"joao@email.com","curso_id":1}'
 
 Matrícula 2
+
 curl -i -X POST http://localhost:3018/api/matriculas -H "Content-Type: application/json" -d '{"aluno":"Maria Oliveira","email":"maria@email.com","curso_id":1}'
 
 Matrícula 3
+
 curl -i -X POST http://localhost:3018/api/matriculas -H "Content-Type: application/json" -d '{"aluno":"Pedro Santos","email":"pedro@email.com","curso_id":2}'
 
 Matrícula 4
+
 curl -i -X POST http://localhost:3018/api/matriculas -H "Content-Type: application/json" -d '{"aluno":"Julia Martins","email":"julia@email.com","curso_id":3}'
 
 
 Consultar os dados
+
 curl -s http://localhost:3018/api/cursos | jq .
 
 curl -s http://localhost:3018/api/matriculas | jq .
