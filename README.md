@@ -190,26 +190,38 @@ fuser -k 3018/tcp
 
 ----------------------------------------------
 Para visualização de gráficos:
-2. Cadastrar cursos
+
+Cadastrar cursos
 Curso 1 — Desenvolvimento Web
 curl -i -X POST http://localhost:3018/api/cursos -H "Content-Type: application/json" -d '{"nome":"Desenvolvimento Web","descricao":"Desenvolvimento de sites e aplicações web","carga_horaria":80,"categoria":"Programacao","instrutor":"Carlos Silva"}'
+
 Curso 2 — Banco de Dados
 curl -i -X POST http://localhost:3018/api/cursos -H "Content-Type: application/json" -d '{"nome":"Banco de Dados","descricao":"Modelagem e gerenciamento de bancos de dados","carga_horaria":60,"categoria":"Tecnologia","instrutor":"Mariana Costa"}'
+
 Curso 3 — Design Digital
 curl -i -X POST http://localhost:3018/api/cursos -H "Content-Type: application/json" -d '{"nome":"Design Digital","descricao":"Fundamentos de design e comunicação visual","carga_horaria":40,"categoria":"Design","instrutor":"Ana Souza"}'
-3. Cadastrar matrículas
+
+
+Cadastrar matrículas
 Matrícula 1
 curl -i -X POST http://localhost:3018/api/matriculas -H "Content-Type: application/json" -d '{"aluno":"Joao Pereira","email":"joao@email.com","curso_id":1}'
+
 Matrícula 2
 curl -i -X POST http://localhost:3018/api/matriculas -H "Content-Type: application/json" -d '{"aluno":"Maria Oliveira","email":"maria@email.com","curso_id":1}'
+
 Matrícula 3
 curl -i -X POST http://localhost:3018/api/matriculas -H "Content-Type: application/json" -d '{"aluno":"Pedro Santos","email":"pedro@email.com","curso_id":2}'
 Matrícula 4
 curl -i -X POST http://localhost:3018/api/matriculas -H "Content-Type: application/json" -d '{"aluno":"Julia Martins","email":"julia@email.com","curso_id":3}'
-4. Consultar os dados
+
+Consultar os dados
 curl -s http://localhost:3018/api/cursos | jq .
+
 curl -s http://localhost:3018/api/matriculas | jq .
+
 curl -s http://localhost:3018/api/v1/dashboard | jq .
+
+
 5. Gerar os gráficos coloridos
 cd ~/plataforma-cursos && source .venv/bin/activate && python3 graficos_coloridos.py
  
