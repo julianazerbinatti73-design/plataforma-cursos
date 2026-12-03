@@ -211,8 +211,10 @@ curl -i -X POST http://localhost:3018/api/matriculas -H "Content-Type: applicati
 
 Matrícula 3
 curl -i -X POST http://localhost:3018/api/matriculas -H "Content-Type: application/json" -d '{"aluno":"Pedro Santos","email":"pedro@email.com","curso_id":2}'
+
 Matrícula 4
 curl -i -X POST http://localhost:3018/api/matriculas -H "Content-Type: application/json" -d '{"aluno":"Julia Martins","email":"julia@email.com","curso_id":3}'
+
 
 Consultar os dados
 curl -s http://localhost:3018/api/cursos | jq .
@@ -222,7 +224,7 @@ curl -s http://localhost:3018/api/matriculas | jq .
 curl -s http://localhost:3018/api/v1/dashboard | jq .
 
 
-5. Gerar os gráficos coloridos
+Gerar os gráficos coloridos
 cd ~/plataforma-cursos && source .venv/bin/activate && python3 graficos_coloridos.py
  
 ## Observação
