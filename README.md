@@ -175,6 +175,7 @@ curl -i -X DELETE http://localhost:3018/api/cursos/$CURSO_ID
 
 
 Executar na ordem, no mesmo terminal, com o servidor rodando na porta 3018.
+
 ----------------------------------------------
 Exercício 2:
 1. Iniciar o servidor:
@@ -190,6 +191,7 @@ fuser -k 3018/tcp
 
 ----------------------------------------------
 Para visualização de gráficos:
+
 Cadastrar cursos
 
 Curso 1 — Desenvolvimento Web
@@ -197,9 +199,11 @@ Curso 1 — Desenvolvimento Web
 curl -i -X POST http://localhost:3018/api/cursos -H "Content-Type: application/json" -d '{"nome":"Desenvolvimento Web","descricao":"Desenvolvimento de sites e aplicações web","carga_horaria":80,"categoria":"Programacao","instrutor":"Carlos Silva"}'
 
 Curso 2 — Banco de Dados
+
 curl -i -X POST http://localhost:3018/api/cursos -H "Content-Type: application/json" -d '{"nome":"Banco de Dados","descricao":"Modelagem e gerenciamento de bancos de dados","carga_horaria":60,"categoria":"Tecnologia","instrutor":"Mariana Costa"}'
 
 Curso 3 — Design Digital
+
 curl -i -X POST http://localhost:3018/api/cursos -H "Content-Type: application/json" -d '{"nome":"Design Digital","descricao":"Fundamentos de design e comunicação visual","carga_horaria":40,"categoria":"Design","instrutor":"Ana Souza"}'
 
 
@@ -232,11 +236,15 @@ curl -s http://localhost:3018/api/v1/dashboard | jq .
 
 
 Gerar os gráficos coloridos
+
 cd ~/plataforma-cursos && source .venv/bin/activate && python3 graficos_coloridos.py
- 
+
+----------------------------------------------
 ## Observação
 
 Os dados são armazenados em arrays JavaScript e permanecem disponíveis somente enquanto o servidor estiver em execução. Ao reiniciar a aplicação, os registros são reiniciados.
+
+----------------------------------------------
 
 ## Equipe
 
