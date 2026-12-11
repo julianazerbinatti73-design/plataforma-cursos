@@ -186,8 +186,23 @@ npm start
 
 ----------------------------------------------
 Exercício 3:
+
+Encerrar o servidor na porta 3018:
+
 fuser -k 3018/tcp
 
+Para cadastro, exclusão e visualização de gráficos
+
+Iniciar o servidor em um terminal:
+
+cd ~/plataforma-cursos
+npm start
+
+Com o servidor rodando, abrir outro terminal e executar:
+
+cd ~/plataforma-cursos
+source .venv/bin/activate
+node menu_cadastro.js
 ----------------------------------------------
 
 ## Observação
