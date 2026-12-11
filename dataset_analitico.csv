@@ -1,2 +1,4 @@
 "ID","NOME","DESCRICAO","CARGA_HORARIA","CATEGORIA","INSTRUTOR","ATIVO"
-1,"Desenvolvimento Web","Curso de desenvolvimento com Node.js e Express",40,"Tecnologia","Maria Silva",true
+1,"Desenvolvimento Web","Fundamentos de desenvolvimento web",40,"Programacao","Joao Silva",true
+2,"Banco de Dados","Fundamentos de banco de dados",30,"Tecnologia","Maria Silva",true
+3,"Design Digital","Fundamentos de design digital",25,"Design","Pedro Silva",true

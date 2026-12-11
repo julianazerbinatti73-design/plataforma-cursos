@@ -1,4 +1,4 @@
-// [FLUXO] Recebendo e acessando os dados da API
+
 const cursos = require("../data/cursos");
 const matriculas = require("../data/matriculas");
 
@@ -28,7 +28,6 @@ function buscarCurso(req, res) {
     const id = Number(req.params.id);
     const curso = cursos.find(item => item.id === id);
 
-    // [ERRO] Verificando se o curso existe
     if (!curso) {
         return res.status(404).json({
             erro: "Curso nao encontrado."
@@ -38,7 +37,6 @@ function buscarCurso(req, res) {
     return res.status(200).json(curso);
 }
 
-// [TRANSF] Cadastrando e manipulando os dados
 function cadastrarCurso(req, res) {
     const {
         nome,
@@ -66,7 +64,6 @@ function cadastrarCurso(req, res) {
     });
 }
 
-// [ERRO] Validando os dados de atualização
 function validarAtualizacao(dados) {
     const {
         nome,
@@ -151,10 +148,8 @@ function atualizarParcialCurso(req, res) {
     });
 }
 
-// [ERRO] Verificando condições para exclusão
 function excluirCurso(req, res) {
     const id = Number(req.params.id);
-
     const indice = cursos.findIndex(item => item.id === id);
 
     if (indice === -1) {
@@ -169,18 +164,30 @@ function excluirCurso(req, res) {
 
     if (possuiMatriculas) {
         return res.status(400).json({
-            erro: "Nao e possivel excluir curso com matriculas."
+            erro: "Nao e possivel excluir curso com matriculas. Exclua as matriculas primeiro."
         });
     }
 
     cursos.splice(indice, 1);
 
+    cursos.forEach((curso, indice) => {
+        curso.id = indice + 1;
+    });
+
+    matriculas.forEach(matricula => {
+        if (matricula.curso_id > id) {
+            matricula.curso_id--;
+        }
+    });
+
+    proximoId = cursos.length + 1;
+
     return res.status(200).json({
-        mensagem: "Curso excluido com sucesso."
+        mensagem: "Curso excluido com sucesso.",
+        cursos
     });
 }
 
-// [TRANSF] Exportando as funções
 module.exports = {
     listarCursos,
     buscarCurso,
@@ -189,3 +196,4 @@ module.exports = {
     atualizarParcialCurso,
     excluirCurso
 };
+
