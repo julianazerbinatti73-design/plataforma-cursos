@@ -201,7 +201,9 @@ npm start
 Com o servidor rodando, abrir outro terminal e executar:
 
 cd ~/plataforma-cursos
+
 source .venv/bin/activate
+
 node menu_cadastro.js
 ----------------------------------------------
 
